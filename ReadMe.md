@@ -35,7 +35,7 @@
 <h3>Currently</h3>
 
 <ul>
-<li>AI Engineer @NYUST, Taiwan</li>
+<li>ASE at PEPAGORA </li>
 <li>Actively on <a href="https://github.com/Hariharanpugazh/CIRA"><b>CIRA</b></a></li>
 <li>Exploring local LLMs, RAG, and agentic AI</li>
 </ul>
