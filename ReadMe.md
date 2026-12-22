@@ -117,14 +117,14 @@
 
 <h3>GitHub Activity</h3>
 
-<a href="https://github.com/Hariharanpugazh"><img
-src="https://github-readme-stats.vercel.app/api?username=Hariharanpugazh&show_icons=true&theme=github_dark&hide_border=true&hide_title=true"
-width="48%"
-alt="GitHub statistics"
-/></a><a href="https://github.com/Hariharanpugazh"><img
-src="https://streak-stats.demolab.com?user=Hariharanpugazh&theme=github-dark&hide_border=true"
-width="48%"
-alt="GitHub streak"
+<a href="https://gitshine.com/stats/Hariharanpugazh"><img
+src="https://gitshine.com/card/Hariharanpugazh?theme=tokyonight&layout=week"
+width="47%"
+alt="Hariharanpugazh's GitHub stats"
+/></a>&nbsp;&nbsp;&nbsp;<a href="https://gitshine.com/worth/Hariharanpugazh"><img
+src="https://gitshine.com/card/Hariharanpugazh?theme=tokyonight&layout=worth"
+width="47%"
+alt="Hariharanpugazh's GitHub worth"
 /></a>
 
 <br/>
