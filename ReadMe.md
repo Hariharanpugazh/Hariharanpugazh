@@ -10,7 +10,7 @@
 <h1>HARIHARAN</h1>
 
 <p>
-<code>AI Engineer</code> · <code>Backend Developer</code>
+<code>AI Engineer</code> · <code>Full Stack Developer</code>
 </p>
 
 <img src="anime.gif" width="200" alt="Harlee's GIF" />
